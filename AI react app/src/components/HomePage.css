@@ -1,0 +1,64 @@
+.home-page {
+  max-width: 900px;
+  margin: 32px auto;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #222;
+}
+
+.home-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfbff 100%);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(17, 24, 39, 0.08);
+  padding: 20px;
+  border: 1px solid #eef2ff;
+}
+
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.home-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.form-row {
+  margin-bottom: 14px;
+}
+
+textarea#rawText {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e6eef8;
+  font-size: 15px;
+  resize: vertical;
+}
+
+.platforms { display:flex; gap: 12px; margin-bottom: 12px; }
+.platforms div { display:flex; align-items:center; gap:6px; }
+
+.btn {
+  background: linear-gradient(90deg,#6d28d9,#7c3aed);
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn:disabled { opacity: 0.6; cursor: not-allowed }
+
+.results { margin-top: 18px; }
+.post-card { background: #fff; border-radius: 10px; padding: 12px; margin-bottom: 10px; border: 1px solid #f1f5f9 }
+.post-card strong { display:block; margin-bottom:6px; color:#111827 }
+.raw-response { background:#0b1220; color:#dbeafe; padding:12px; border-radius:8px; font-family: monospace; white-space:pre-wrap }
+
+.hint { background:#fff7ed; border:1px solid #ffedd5; padding:10px; border-radius:8px }
+
+.small { font-size: 13px; color:#475569 }
